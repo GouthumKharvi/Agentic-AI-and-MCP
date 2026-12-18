@@ -1,0 +1,12 @@
+Result: 3.1414926535900345
+Code:
+def calculate_series(num_terms):
+    total = 0.0
+    for i in range(num_terms):
+        if i % 2 == 0:
+            total += 1 / (2 * i + 1)
+        else:
+            total -= 1 / (2 * i + 1)
+    return total * 4
+
+result = calculate_series(10000)
